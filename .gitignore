@@ -1,0 +1,4 @@
+profiles/
+*.dpapi
+*.meta.json
+*.zip
